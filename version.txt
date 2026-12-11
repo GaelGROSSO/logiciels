@@ -5,7 +5,7 @@ Minuteur 3.1
 Morphez 3.0
 VisuCourbes 1.0
 CryptFacile 2.0
-EditionMultiImages 1.4
+EditionMultiImages 1.5
 STEPCAL 1.2
 VAREXP_EDITOR 2.1
 EditeurPdf 2.0
